@@ -1,123 +1,123 @@
 {
  "airbnb": {
   "latest": "0.4.0",
-  "checked": "2026-12-12T22:26:31Z"
+  "checked": "2026-12-13T21:53:10Z"
  },
  "airtable": {
   "latest": "1.14.0",
-  "checked": "2026-12-12T22:26:30Z"
+  "checked": "2026-12-13T21:53:09Z"
  },
  "atlassian": {
   "latest": "0.24.10",
-  "checked": "2026-12-12T22:26:35Z"
+  "checked": "2026-12-13T21:53:15Z"
  },
  "aws-docs": {
   "latest": "1.2.8",
-  "checked": "2026-12-12T22:26:35Z"
+  "checked": "2026-12-13T21:53:15Z"
  },
  "aws-kb-retrieval": {
   "latest": "0.6.2",
-  "checked": "2026-12-12T22:19:41Z"
+  "checked": "2026-12-13T21:46:05Z"
  },
  "azure": {
   "latest": "3.0.3",
-  "checked": "2026-12-12T22:26:32Z"
+  "checked": "2026-12-13T21:53:12Z"
  },
  "brave-search": {
   "latest": "0.6.2",
-  "checked": "2026-12-12T22:19:05Z"
+  "checked": "2026-12-13T21:45:28Z"
  },
  "browser-tools": {
   "latest": "2.0.4",
-  "checked": "2026-12-12T22:25:50Z"
+  "checked": "2026-12-13T21:52:20Z"
  },
  "browserbase": {
   "latest": "2.4.3",
-  "checked": "2026-12-12T22:25:48Z"
+  "checked": "2026-12-13T21:52:18Z"
  },
  "chrome-devtools": {
   "latest": "1.16.0",
-  "checked": "2026-12-12T22:26:32Z"
+  "checked": "2026-12-13T21:53:12Z"
  },
  "circleci": {
   "latest": "0.21.0",
-  "checked": "2026-12-12T22:26:30Z"
+  "checked": "2026-12-13T21:53:09Z"
  },
  "cloudflare": {
   "latest": "0.2.0",
-  "checked": "2026-12-12T22:26:33Z"
+  "checked": "2026-12-13T21:53:12Z"
  },
  "context7": {
   "latest": "4.9.9",
-  "checked": "2026-12-12T22:19:43Z"
+  "checked": "2026-12-13T21:46:06Z"
  },
  "desktop-commander": {
   "latest": "0.3.6",
-  "checked": "2026-12-12T22:25:49Z"
+  "checked": "2026-12-13T21:52:18Z"
  },
  "duckduckgo": {
   "latest": "0.7.0",
-  "checked": "2026-12-12T22:26:35Z"
+  "checked": "2026-12-13T21:53:15Z"
  },
  "ea-playwright": {
   "latest": "1.0.12",
-  "checked": "2026-12-12T22:25:50Z"
+  "checked": "2026-12-13T21:52:20Z"
  },
  "everart": {
   "latest": "0.6.2",
-  "checked": "2026-12-12T22:19:42Z"
+  "checked": "2026-12-13T21:46:05Z"
  },
  "everything": {
   "latest": "2026.8.31",
-  "checked": "2026-12-12T22:19:03Z"
+  "checked": "2026-12-13T21:45:25Z"
  },
  "exa": {
-  "latest": "3.5.1",
-  "checked": "2026-12-12T22:25:48Z"
+  "latest": "3.5.2",
+  "checked": "2026-12-13T21:52:17Z"
  },
  "fetch": {
   "latest": "2026.12.11",
-  "checked": "2026-12-12T22:26:33Z"
+  "checked": "2026-12-13T21:53:12Z"
  },
  "figma": {
   "latest": "0.13.2",
-  "checked": "2026-12-12T22:25:49Z"
+  "checked": "2026-12-13T21:52:19Z"
  },
  "filesystem": {
   "latest": "2026.8.31",
-  "checked": "2026-12-12T22:19:02Z"
+  "checked": "2026-12-13T21:45:24Z"
  },
  "firecrawl": {
   "latest": "3.43.1",
-  "checked": "2026-12-12T22:19:43Z"
+  "checked": "2026-12-13T21:46:06Z"
  },
  "git": {
   "latest": "2026.12.11",
-  "checked": "2026-12-12T22:26:33Z"
+  "checked": "2026-12-13T21:53:12Z"
  },
  "github-ref": {
   "latest": "2025.4.8",
-  "checked": "2026-12-12T22:19:03Z"
+  "checked": "2026-12-13T21:45:26Z"
  },
  "gitlab-ref": {
   "latest": "2025.4.25",
-  "checked": "2026-12-12T22:19:04Z"
+  "checked": "2026-12-13T21:45:26Z"
  },
  "google-maps": {
   "latest": "0.6.2",
-  "checked": "2026-12-12T22:19:05Z"
+  "checked": "2026-12-13T21:45:28Z"
  },
  "heroku": {
   "latest": "1.3.0",
-  "checked": "2026-12-12T22:25:49Z"
+  "checked": "2026-12-13T21:52:19Z"
  },
  "hubspot": {
   "latest": "0.4.0",
-  "checked": "2026-12-12T22:25:50Z"
+  "checked": "2026-12-13T21:52:20Z"
  },
  "kubernetes": {
   "latest": "4.2.5",
-  "checked": "2026-12-12T22:25:49Z"
+  "checked": "2026-12-13T21:52:18Z"
  },
  "magic-21st": {
   "latest": "0.1.0",
@@ -130,17 +130,20 @@
    "0.2.3",
    "0.2.1",
    "0.2.2",
+   "0.2.3",
+   "0.2.1",
+   "0.2.2",
    "0.2.3"
   ],
-  "checked": "2026-12-12T22:26:15Z"
+  "checked": "2026-12-13T21:52:50Z"
  },
  "memory": {
   "latest": "2026.8.31",
-  "checked": "2026-12-12T22:19:03Z"
+  "checked": "2026-12-13T21:45:25Z"
  },
  "mongodb": {
   "latest": "3.5.0",
-  "checked": "2026-12-12T22:25:51Z"
+  "checked": "2026-12-13T21:52:21Z"
  },
  "mysql": {
   "latest": "1.0.0",
@@ -153,50 +156,54 @@
    "2.0.9",
    "2.0.7",
    "2.0.8",
+   "2.0.9",
+   "2.0.7",
+   "2.0.8",
    "2.0.9"
   ],
-  "checked": "2026-12-12T22:26:30Z"
+  "checked": "2026-12-13T21:53:08Z"
  },
  "notion": {
   "latest": "2.6.2",
-  "checked": "2026-12-12T22:19:43Z"
+  "checked": "2026-12-13T21:46:07Z"
  },
  "playwright": {
   "latest": "0.0.87",
-  "checked": "2026-12-12T22:19:42Z"
+  "checked": "2026-12-13T21:46:06Z"
  },
  "postgres-ref": {
   "latest": "0.6.2",
-  "checked": "2026-12-12T22:19:04Z"
+  "checked": "2026-12-13T21:45:27Z"
  },
  "puppeteer-ref": {
   "latest": "2025.5.12",
-  "checked": "2026-12-12T22:19:04Z"
+  "checked": "2026-12-13T21:45:27Z"
  },
  "railway": {
   "latest": "0.1.11",
   "failed": [
    "0.1.12",
    "0.1.12",
+   "0.1.12",
    "0.1.12"
   ],
-  "checked": "2026-12-12T22:26:32Z"
+  "checked": "2026-12-13T21:53:11Z"
  },
  "sentry": {
   "latest": "4.8.0",
-  "checked": "2026-12-12T22:25:47Z"
+  "checked": "2026-12-13T21:52:11Z"
  },
  "sequential-thinking": {
   "latest": "2026.8.31",
-  "checked": "2026-12-12T22:19:03Z"
+  "checked": "2026-12-13T21:45:25Z"
  },
  "shopify-dev": {
   "latest": "1.19.7",
-  "checked": "2026-12-12T22:26:30Z"
+  "checked": "2026-12-13T21:53:09Z"
  },
  "slack-ref": {
   "latest": "2025.4.25",
-  "checked": "2026-12-12T22:19:04Z"
+  "checked": "2026-12-13T21:45:26Z"
  },
  "stripe": {
   "latest": "0.2.5",
@@ -209,28 +216,31 @@
    "0.3.4",
    "0.3.2",
    "0.3.3",
+   "0.3.4",
+   "0.3.2",
+   "0.3.3",
    "0.3.4"
   ],
-  "checked": "2026-12-12T22:25:47Z"
+  "checked": "2026-12-13T21:52:11Z"
  },
  "tavily": {
   "latest": "0.2.22",
-  "checked": "2026-12-12T22:25:48Z"
+  "checked": "2026-12-13T21:52:17Z"
  },
  "time": {
   "latest": "2026.12.5",
-  "checked": "2026-12-12T22:26:33Z"
+  "checked": "2026-12-13T21:53:12Z"
  },
  "youtube-transcript": {
   "latest": "0.1.1",
-  "checked": "2026-12-12T22:25:51Z"
+  "checked": "2026-12-13T21:52:21Z"
  },
  "supabase": {
   "latest": "0.21.0",
-  "checked": "2026-12-12T22:19:43Z"
+  "checked": "2026-12-13T21:46:07Z"
  },
  "qdrant": {
   "latest": "0.8.1",
-  "checked": "2026-12-12T22:26:35Z"
+  "checked": "2026-12-13T21:53:15Z"
  }
 }
