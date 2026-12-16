@@ -1,5 +1,50 @@
 [
  {
+  "id": "mongodb@3.6.0",
+  "server": "mongodb",
+  "package": "mongodb-mcp-server",
+  "from": "3.5.0",
+  "to": "3.6.0",
+  "bump": "minor",
+  "published": "2026-12-15T17:05:17.784Z",
+  "detected": "2026-12-16T02:32:15Z",
+  "source": "scan",
+  "capdiff": "1.0.0rc1",
+  "widening": true,
+  "max_severity": "high",
+  "findings": [
+   {
+    "severity": "high",
+    "kind": "tool_added",
+    "tool": "atlas-local-delete-deployment",
+    "message": "new tool 'atlas-local-delete-deployment' (delete, destructive, network)",
+    "id": "tool_added:mongodb/atlas-local-delete-deployment"
+   },
+   {
+    "severity": "medium",
+    "kind": "tool_added",
+    "tool": "atlas-local-connect-deployment",
+    "message": "new tool 'atlas-local-connect-deployment' (network)",
+    "id": "tool_added:mongodb/atlas-local-connect-deployment"
+   },
+   {
+    "severity": "medium",
+    "kind": "tool_added",
+    "tool": "atlas-local-create-deployment",
+    "message": "new tool 'atlas-local-create-deployment' (network, write)",
+    "id": "tool_added:mongodb/atlas-local-create-deployment"
+   },
+   {
+    "severity": "medium",
+    "kind": "tool_added",
+    "tool": "atlas-local-list-deployments",
+    "message": "new tool 'atlas-local-list-deployments' (network)",
+    "id": "tool_added:mongodb/atlas-local-list-deployments"
+   }
+  ],
+  "changes": 5
+ },
+ {
   "id": "git@2026.12.11",
   "server": "git",
   "package": "mcp-server-git",
