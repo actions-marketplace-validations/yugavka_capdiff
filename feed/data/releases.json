@@ -1,5 +1,36 @@
 [
  {
+  "id": "firecrawl@3.44.0",
+  "server": "firecrawl",
+  "package": "firecrawl-mcp",
+  "from": "3.43.1",
+  "to": "3.44.0",
+  "bump": "minor",
+  "published": "2026-12-17T05:41:26.385Z",
+  "detected": "2026-12-17T13:16:06Z",
+  "source": "scan",
+  "capdiff": "1.0.0rc1",
+  "widening": true,
+  "max_severity": "medium",
+  "findings": [
+   {
+    "severity": "medium",
+    "kind": "description_widened",
+    "tool": "firecrawl_feedback",
+    "message": "tool 'firecrawl_feedback' description now changes when or how the model uses it: gives the model instructions ('Never')",
+    "id": "description_widened:firecrawl/firecrawl_feedback#description"
+   },
+   {
+    "severity": "medium",
+    "kind": "tool_added",
+    "tool": "firecrawl_job_cancel",
+    "message": "new tool 'firecrawl_job_cancel' (destructive)",
+    "id": "tool_added:firecrawl/firecrawl_job_cancel"
+   }
+  ],
+  "changes": 14
+ },
+ {
   "id": "mongodb@3.6.0",
   "server": "mongodb",
   "package": "mongodb-mcp-server",
